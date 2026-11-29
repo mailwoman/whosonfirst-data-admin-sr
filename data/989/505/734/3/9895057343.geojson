@@ -9,6 +9,18 @@
     "geom:bbox":"-54.44449,5.7813,-54.44449,5.7813",
     "geom:latitude":5.7813,
     "geom:longitude":-54.44449,
+    "gn:admin1_code":"13",
+    "gn:asciiname":"Wanhatti",
+    "gn:country_code":"SR",
+    "gn:dem":20,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3382762,
+    "gn:latitude":5.7813,
+    "gn:longitude":-54.44449,
+    "gn:modification_date":"2015-08-07",
+    "gn:name":"Wanhatti",
+    "gn:timezone":"America/Paramaribo",
     "iso:country":"SR",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091712845 (Wanhatti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3382762: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3382762"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057343,
-    "wof:lastmodified":1795735188,
+    "wof:lastmodified":1795933148,
     "wof:name":"Wanhatti",
     "wof:parent_id":1091712845,
     "wof:placetype":"locality",

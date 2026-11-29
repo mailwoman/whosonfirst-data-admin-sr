@@ -9,6 +9,18 @@
     "geom:bbox":"-55.71673,3.15798,-55.71673,3.15798",
     "geom:latitude":3.15798,
     "geom:longitude":-55.71673,
+    "gn:admin1_code":"18",
+    "gn:asciiname":"Pelelu Tepu",
+    "gn:country_code":"SR",
+    "gn:dem":168,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3382937,
+    "gn:latitude":3.15798,
+    "gn:longitude":-55.71673,
+    "gn:modification_date":"2017-09-14",
+    "gn:name":"Pelelu Tepu",
+    "gn:timezone":"America/Paramaribo",
     "iso:country":"SR",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091713471 (Tapanahony), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3382937: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3382937"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057344,
-    "wof:lastmodified":1795735188,
+    "wof:lastmodified":1795933148,
     "wof:name":"Pelelu Tepu",
     "wof:parent_id":1091713471,
     "wof:placetype":"locality",

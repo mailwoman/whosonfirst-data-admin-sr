@@ -9,6 +9,18 @@
     "geom:bbox":"-55.29384,5.76991,-55.29384,5.76991",
     "geom:latitude":5.76991,
     "geom:longitude":-55.29384,
+    "gn:admin1_code":"19",
+    "gn:asciiname":"Koewarasan",
+    "gn:country_code":"SR",
+    "gn:dem":6,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":10349655,
+    "gn:latitude":5.76991,
+    "gn:longitude":-55.29384,
+    "gn:modification_date":"2018-11-26",
+    "gn:name":"Koewarasan",
+    "gn:timezone":"America/Paramaribo",
     "iso:country":"SR",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091713435 (Koewarasan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 10349655: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/10349655"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057353,
-    "wof:lastmodified":1795735188,
+    "wof:lastmodified":1795933148,
     "wof:name":"Koewarasan",
     "wof:parent_id":1091713435,
     "wof:placetype":"locality",

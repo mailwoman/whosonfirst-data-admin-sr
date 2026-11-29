@@ -9,6 +9,18 @@
     "geom:bbox":"-55.34797,5.25174,-55.34797,5.25174",
     "geom:latitude":5.25174,
     "geom:longitude":-55.34797,
+    "gn:admin1_code":"10",
+    "gn:asciiname":"Kwakoegron",
+    "gn:country_code":"SR",
+    "gn:dem":24,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3383783,
+    "gn:latitude":5.25174,
+    "gn:longitude":-55.34797,
+    "gn:modification_date":"2015-08-07",
+    "gn:name":"Kwakoegron",
+    "gn:timezone":"America/Paramaribo",
     "iso:country":"SR",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091712207 (Kwakoegron), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3383783: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3383783"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057346,
-    "wof:lastmodified":1795735188,
+    "wof:lastmodified":1795933148,
     "wof:name":"Kwakoegron",
     "wof:parent_id":1091712207,
     "wof:placetype":"locality",

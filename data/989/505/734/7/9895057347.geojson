@@ -9,7 +9,19 @@
     "geom:bbox":"-55.4,5.75,-55.4,5.75",
     "geom:latitude":5.75,
     "geom:longitude":-55.4,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Kampong Baroe",
+    "gn:country_code":"SR",
+    "gn:dem":3,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA2",
+    "gn:geonameid":3383943,
+    "gn:latitude":5.75,
+    "gn:longitude":-55.4,
+    "gn:modification_date":"2026-03-25",
+    "gn:name":"Kampong Baroe",
     "gn:population":2248,
+    "gn:timezone":"America/Paramaribo",
     "iso:country":"SR",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091711621 (Kampong Baroe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3383943: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3383943"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895057347,
-    "wof:lastmodified":1795735188,
+    "wof:lastmodified":1795933148,
     "wof:name":"Kampong Baroe",
     "wof:parent_id":1091711621,
     "wof:placetype":"locality",
