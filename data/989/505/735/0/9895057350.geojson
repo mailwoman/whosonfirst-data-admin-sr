@@ -9,6 +9,18 @@
     "geom:bbox":"-55.06667,5.4,-55.06667,5.4",
     "geom:latitude":5.4,
     "geom:longitude":-55.06667,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Carolina",
+    "gn:country_code":"SR",
+    "gn:dem":29,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3384452,
+    "gn:latitude":5.4,
+    "gn:longitude":-55.06667,
+    "gn:modification_date":"1993-12-15",
+    "gn:name":"Carolina",
+    "gn:timezone":"America/Paramaribo",
     "iso:country":"SR",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091712133 (Oost), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3384452: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3384452"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895057350,
-    "wof:lastmodified":1795735188,
+    "wof:lastmodified":1795933148,
     "wof:name":"Carolina",
     "wof:parent_id":1091712133,
     "wof:placetype":"locality",

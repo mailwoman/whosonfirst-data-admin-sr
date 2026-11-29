@@ -9,7 +9,19 @@
     "geom:bbox":"-55.67406,5.8387,-55.67406,5.8387",
     "geom:latitude":5.8387,
     "geom:longitude":-55.67406,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Calcutta",
+    "gn:country_code":"SR",
+    "gn:dem":13,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3384461,
+    "gn:latitude":5.8387,
+    "gn:longitude":-55.67406,
+    "gn:modification_date":"2026-03-25",
+    "gn:name":"Calcutta",
     "gn:population":1647,
+    "gn:timezone":"America/Paramaribo",
     "iso:country":"SR",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091712727 (Calcutta), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3384461: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3384461"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895057351,
-    "wof:lastmodified":1795735188,
+    "wof:lastmodified":1795933148,
     "wof:name":"Calcutta",
     "wof:parent_id":1091712727,
     "wof:placetype":"locality",

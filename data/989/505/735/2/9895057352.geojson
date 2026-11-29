@@ -9,7 +9,19 @@
     "geom:bbox":"-55.01773,5.84905,-55.01773,5.84905",
     "geom:latitude":5.84905,
     "geom:longitude":-55.01773,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Alkmaar",
+    "gn:country_code":"SR",
+    "gn:dem":2,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3384788,
+    "gn:latitude":5.84905,
+    "gn:longitude":-55.01773,
+    "gn:modification_date":"2026-03-25",
+    "gn:name":"Alkmaar",
     "gn:population":5561,
+    "gn:timezone":"America/Paramaribo",
     "iso:country":"SR",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091711865 (Alkmaar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3384788: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3384788"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895057352,
-    "wof:lastmodified":1795735188,
+    "wof:lastmodified":1795933148,
     "wof:name":"Alkmaar",
     "wof:parent_id":1091711865,
     "wof:placetype":"locality",
